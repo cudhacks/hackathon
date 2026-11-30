@@ -1,6 +1,6 @@
 # CUDHacks 2027: AI for the UAE
 
-Website for CUDHacks 2027 ("AI for the UAE: Solving National Challenges"), organised by the AIMER & Software Engineering Clubs at Canadian University Dubai, supported by etisalat by e&. Fri 19 March 2027 (online) and Sat 20 March 2027 (on campus at CUD).
+Website for CUDHacks 2027 ("AI for the UAE: Solving National Challenges"), organised by the AIMER & Software Engineering Clubs at Canadian University Dubai, supported by Etisalat. Fri 19 March 2027 (online) and Sat 20 March 2027 (on campus at CUD).
 
 There are three tracks: Digital UAE, Sustainable UAE and Empowering UAE Communities. Each has suggested challenge statements, and teams can also propose their own UAE problem. The page also covers open data sources, impact-based judging and the 30-day follow-up demo and pilot path.
 
